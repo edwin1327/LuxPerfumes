@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lux Perfumes - Elegancia en cada fragancia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo">Lux<span>Perfumes</span></h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#main">Inicio</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Elegancia en cada fragancia</h2>
+                <p>Descubre la esencia de tu personalidad</p>
+                <a href="#catalogo" class="btn">Explorar colección</a>
+            </div>
+        </section>
+
+        <section id="catalogo" class="catalog-section">
+            <div class="container">
+                <h2 class="section-title">Nuestro Catálogo</h2>
+                
+                <div class="search-filter">
+                    <div class="search-box">
+                        <input type="text" id="search-input" placeholder="Buscar por nombre o marca...">
+                        <button id="search-btn">Buscar</button>
+                    </div>
+                    <div class="filter-options">
+                        <select id="gender-filter">
+                            <option value="all">Todos</option>
+                            <option value="hombre">Hombre</option>
+                            <option value="mujer">Mujer</option>
+                            <option value="unisex">Unisex</option>
+                        </select>
+                        <select id="brand-filter">
+                            <option value="all">Todas las marcas</option>
+                            <!-- Las opciones de marca se llenarán con JS -->
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="products-container">
+                    <!-- Los productos se cargarán dinámicamente con JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lux Perfumes</h3>
+                    <p>Elegancia y sofisticación en cada fragancia.</p>
+                    <p>NOTA IMPORTANTE: todas nuestros perfumes son réplica AAA de alta calidad.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>info@luxperfumes.com</p>
+                    <p>+57 301 499 8085</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="#"><span class="icon">Instagram</span></a>
+                        <a href="#"><span class="icon">Facebook</span></a>
+                        <a href="#"><span class="icon">Pinterest</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
